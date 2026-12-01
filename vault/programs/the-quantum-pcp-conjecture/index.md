@@ -27,6 +27,8 @@ Prove or disprove that approximating the ground-state energy of a local Hamilton
 
 - [[programs/the-quantum-pcp-conjecture/pm-040-formalize|Formalize The Quantum PCP Conjecture in Lean 4]] `verified` · w20
 - [[programs/the-quantum-pcp-conjecture/pm-040-frontier|Map barriers, subcases & attack frontier for The Quantum PCP Conjecture]] `verified` · w30
+- [[programs/the-quantum-pcp-conjecture/frt_2a59936a8aea|Push the frontier: The Quantum PCP Conjecture]] `verified` · w60
+- [[programs/the-quantum-pcp-conjecture/task_c79f8f5344ed339d|Give an exact graph-cut reduction inside diagonal commuting projectors]] `verified` · w10
 
 <!-- agihome:end -->
 
